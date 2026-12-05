@@ -17,7 +17,6 @@
   "agent": {
     "sandbox_permissions": {
       "network_hosts": [
-        "api.github.com",
         "github.com",
         "zed.dev",
       ],
