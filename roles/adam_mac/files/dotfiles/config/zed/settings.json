@@ -34,6 +34,9 @@
         "mcp:vmpal:vmpal_act": {
           "default": "allow"
         },
+        "mcp:vmpal:vmpal_cli_help": {
+          "default": "allow"
+        },
         "mcp:vmpal:vmpal_exec": {
           "default": "allow"
         },
@@ -41,6 +44,9 @@
           "default": "allow"
         },
         "mcp:vmpal:vmpal_get_vm": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_list_containers": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_list_systems": {
