@@ -15,6 +15,10 @@
     },
   },
   "agent": {
+    "auto_compact": {
+      "enabled": true,
+      "threshold": "40%"
+    },
     "sandbox_permissions": {
       "network_hosts": [
         "github.com",
