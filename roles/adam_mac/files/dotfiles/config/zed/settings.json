@@ -86,13 +86,13 @@
           "default": "confirm",
           "always_allow": [
             {
-              "pattern": "\\b(cat|command|cut|echo|exit|file|find|grep|head|ls|nl|od|printf|pwd|rg|sd|sed|shasum|sleep|sort|tail|test|touch|true|uniq|wc|which|xargs grep)\\b"
+              "pattern": "\\b(awk|cat|command|cut|date|echo|exit|file|find|grep|groups|head|id|ls|nl|od|printenv|printf|pwd|readlink|rg|sd|sed|shasum|sleep|sort|stat|tail|test|touch|true|uniq|wc|which|xargs grep)\\b"
             },
             {
               "pattern": "\\bgh (issue (view)|pr (diff|view))\\b"
             },
             {
-              "pattern": "\\bgit ((--no-optional-locks|--no-pager) )*(blame|check-ignore|diff|hash-object|log|ls-files|ls-remote|merge-base|remote -v$|rev-list|rev-parse|show|stash (list|show)|status|worktree (list))\\b"
+              "pattern": "\\bgit ((--no-optional-locks|--no-pager) )*(blame|check-ignore|diff|grep|hash-object|log|ls-files|ls-remote|merge-base|reflog|remote -v$|rev-list|rev-parse|show|stash (list|show)|status|worktree (list))\\b"
             },
             {
               "pattern": "^git ((--no-optional-locks|--no-pager) )*branch( -vv)?( --show-current| (-l|--list)( -vv)?( [\\w.][\\w./-]*)*( --format=('[^']*'|\\S+))?)?$"
