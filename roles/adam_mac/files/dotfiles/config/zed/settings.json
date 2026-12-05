@@ -10,8 +10,8 @@
   "context_servers": {
     "vmpal": {
       "enabled": true,
-      "command": "/Applications/VMPal.app/Contents/Helpers/VMPalMachine.app/Contents/MacOS/VMPalMachine",
-      "args": ["--mcp-library"]
+      "command": "/bin/sh",
+      "args": ["-c", "if [ -x ~/Applications/VMPal.app/Contents/Helpers/VMPalMachine.app/Contents/MacOS/VMPalMachine ]; then exec ~/Applications/VMPal.app/Contents/Helpers/VMPalMachine.app/Contents/MacOS/VMPalMachine --mcp-library; else exec /Applications/VMPal.app/Contents/Helpers/VMPalMachine.app/Contents/MacOS/VMPalMachine --mcp-library; fi"]
     },
   },
   "agent": {
