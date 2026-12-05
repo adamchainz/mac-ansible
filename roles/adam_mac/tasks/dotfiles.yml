@@ -20,7 +20,6 @@
     state: link
   loop:
   - ansible.cfg
-  - config/karabiner
   - config/ripgreprc
   - config/starship.toml
   - config/gh/config.yml

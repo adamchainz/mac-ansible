@@ -92,7 +92,6 @@ homebrew_cask_packages:
 - inkscape
 - iterm2
 - java
-- karabiner-elements
 - keyboard-maestro
 - mactex
 - stats
