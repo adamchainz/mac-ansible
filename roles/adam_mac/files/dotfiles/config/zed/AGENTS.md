@@ -11,6 +11,7 @@
 
 - Use `uv run python` to run Python.
 - If a project has a `tox.ini` file, use `tox` to run tests, selecting just one environment by default, like `tox -e py314-django61`.
+- For sandboxed Python commands, set `UV_CACHE_DIR="$TMPDIR/uv-cache"` so `uv` does not use the shared cache.
 
 ## Git
 
