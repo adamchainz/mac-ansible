@@ -49,10 +49,19 @@
   tags:
   - dotfiles
 
+- name: atuin daemon service status
+  command: brew services info atuin --json
+  register: atuin_service_info
+  changed_when: false
+  tags:
+  - dotfiles
+
 - name: atuin daemon service
-  command: brew services start atuin
-  register: atuin_service
-  changed_when: "'already started' not in atuin_service.stdout + atuin_service.stderr"
+  # Restart rather than start: after an upgrade, launchd can keep the job
+  # loaded but refuse to spawn the new binary, and start then fails to
+  # bootstrap it.
+  command: brew services restart atuin
+  when: not (atuin_service_info.stdout | from_json)[0].running
   tags:
   - dotfiles
 
