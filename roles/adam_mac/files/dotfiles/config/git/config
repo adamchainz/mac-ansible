@@ -90,6 +90,7 @@
 
 [credential "https://git.heroku.com"]
     provider = generic
+    helper = !heroku git:credentials
 
 [credential "https://gist.github.com"]
     helper =
