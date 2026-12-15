@@ -67,9 +67,6 @@ checkout = git clone 'git@github.com:adamchainz/django-linear-migrations.git' 'd
 [Documents/Projects/_mine/_open/django-mcpz]
 checkout = git clone 'git@github.com:adamchainz/django-mcpz.git' 'django-mcpz'
 
-[Documents/Projects/_mine/_open/django-minify-html]
-checkout = git clone 'git@github.com:adamchainz/django-minify-html.git' 'django-minify-html'
-
 [Documents/Projects/_mine/_open/django-msgspec]
 checkout = git clone 'git@github.com:adamchainz/django-msgspec.git' 'django-msgspec'
 
