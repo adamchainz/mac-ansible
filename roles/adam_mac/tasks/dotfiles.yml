@@ -3,6 +3,7 @@
     path: '~/.{{ item }}'
     state: directory
   loop:
+  - agents/skills/vmpal
   - innotop
   - ipython/profile_default/startup
   - config/atuin
@@ -19,6 +20,7 @@
     path: '~/.{{ item }}'
     state: link
   loop:
+  - agents/skills/vmpal/SKILL.md
   - ansible.cfg
   - config/ripgreprc
   - config/starship.toml
