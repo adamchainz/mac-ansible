@@ -32,25 +32,34 @@
     "enable_feedback": false,
     "tool_permissions": {
       "tools": {
-        "mcp:vmpal:vmpal_send_files": {
-          "default": "allow"
-        },
         "mcp:vmpal:vmpal_act": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_cli_help": {
           "default": "allow"
         },
+        "mcp:vmpal:vmpal_delete_sandbox": {
+          "default": "allow"
+        },
         "mcp:vmpal:vmpal_exec": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_exec_admin": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_exec_result": {
           "default": "allow"
         },
-        "mcp:vmpal:vmpal_get_vm": {
+        "mcp:vmpal:vmpal_get_library": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_get_sandbox": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_list_containers": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_list_sandboxes": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_list_systems": {
@@ -60,6 +69,12 @@
           "default": "allow"
         },
         "mcp:vmpal:vmpal_observe": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_sandbox_exec": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_sandbox_result": {
           "default": "allow"
         },
         "mcp:vmpal:vmpal_screenshot": {
@@ -72,6 +87,9 @@
           "default": "allow"
         },
         "mcp:vmpal:vmpal_status": {
+          "default": "allow"
+        },
+        "mcp:vmpal:vmpal_tree": {
           "default": "allow"
         },
         "skill": {
